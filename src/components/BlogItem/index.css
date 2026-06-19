@@ -1,0 +1,22 @@
+/* Write your CSS code here */
+.BlogItem-container {
+  display: flex;
+  flex-direction: column;
+}
+.flex {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.heads {
+  font-size: 25px;
+  font-family: 'Roboto';
+  color: #12022f;
+}
+.para {
+  color: #9aa5b1;
+}
+.date {
+  color: #616e7c;
+}
